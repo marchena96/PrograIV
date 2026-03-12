@@ -6,13 +6,11 @@ export const CounterControls = () => {
         const [count, setCount] = useState(0);
         useEffect(() => {
             if (count == 10) {
-                console.log('termine');
+                console.log('terminé!');
                 setCount(0);
             }
         }, [count])
-
     }
-
 
     return (
         <>

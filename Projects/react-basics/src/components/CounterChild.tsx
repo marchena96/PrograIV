@@ -19,7 +19,6 @@ export const Counter = () => {
         setCounter(0);
     }
 
-
     return (
         <div>
             {/* Tu código del contador aquí */}

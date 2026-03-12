@@ -5,11 +5,10 @@ export const CounterLog = () => {
 
     // Listen the load of this componene
     // Si dejamos el arreglo vacío solo se ejecuta una vez
+
     useEffect(() => {
         console.log('Probando el useEffect', 'Actualizando contador...')
     }, [counter]);  // ListeningUpdate: Se ejecuta el console log cada vez que se ejecuta el contador
-
-
 
     const increment = () => {
         setCounter(counter + 1);
@@ -22,7 +21,6 @@ export const CounterLog = () => {
     const reset = () => {
         setCounter(0);
     }
-
 
     return (
         <div>

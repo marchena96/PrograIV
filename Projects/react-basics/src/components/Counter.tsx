@@ -9,10 +9,7 @@ import { useState } from "react";
 
 export const Counter = () => {
 
-
-
     const [counter, setCounter] = useState(0);
-
 
     const increment = () => {
         setCounter(counter + 1);
@@ -25,7 +22,6 @@ export const Counter = () => {
     const reset = () => {
         setCounter(0);
     }
-
 
     return (
         <div>

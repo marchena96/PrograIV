@@ -1,14 +1,16 @@
 import { ComponentProps } from './components/ComponentProps'
 import './components/Counter'
 import { Counter } from './components/Counter'
+import { CounterControls } from './components/CounterControls'
 import { CounterLog } from './components/CounterLog'
 import { CountToTen } from './components/CountToTen'
+
 function App() {
 
   return (
     <>
       <h1>Progra IV Session 3</h1>
-      <CounterChild title='Test1' />
+      <CounterControls />
     </>
   )
 }
