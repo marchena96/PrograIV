@@ -1,3 +1,5 @@
+// Componente Padre
+import { counterChildB }
 import { useState } from "react";
 
 export const Counter = () => {
@@ -28,6 +30,8 @@ export const Counter = () => {
             <button onClick={decrement}>Decrementar</button>
             <button onClick={reset}>Reset</button>
 
+
+            <CounterChildB />
         </div>
     );
 }

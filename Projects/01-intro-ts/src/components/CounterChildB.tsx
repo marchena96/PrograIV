@@ -1,0 +1,4 @@
+type CounterChildProps = {
+    incrementar: () => void
+
+}
