@@ -5,7 +5,7 @@ const UseRefTest = () => {
     const [text, setText] = useState('');
     const [keys, setKeys] = useState<string[]>([]);
 
-    const palabrasClave: string[] = ['UNA', 'Campus', 'Nicoya'];
+    const palabrasClave: string[] = ['UNA', 'Campus', 'Nicoya', '504100479'];
 
     const handleChange = () => {
         // 1. Capturamos lo que se escribe directamente desde tu useRef
